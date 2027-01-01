@@ -1,6 +1,6 @@
 import React from "react"
 import { useState, useEffect } from "react"
-import "../app.css"
+import "../App.css"
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false)
